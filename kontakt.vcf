@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Kocaalan;Kevin;;;
+FN:Kevin Kocaalan
+ORG:Limited Kickz GmbH
+TITLE:Geschäftsführer
+TEL;TYPE=CELL,VOICE:+491722552952
+EMAIL;TYPE=INTERNET,WORK:Limitedkickz@hotmail.com
+URL:https://www.limited-kickz.de
+X-SOCIALPROFILE;TYPE=instagram:https://instagram.com/limitedkickz_official
+ADR;TYPE=WORK:;;;Hamm;;;Deutschland
+NOTE:Sneaker-Customizing · Instagram: @limitedkickz_official
+END:VCARD
